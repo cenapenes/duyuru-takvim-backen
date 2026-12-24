@@ -1,0 +1,12 @@
+flask
+flask-sqlalchemy
+flask-cors
+psycopg[binary]
+gunicorn
+opencv-python-headless
+pytesseract
+pypdf
+google-genai
+pydantic
+python-dotenv
+numpy
